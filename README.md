@@ -6,15 +6,15 @@
 
   <p>
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=238636&center=true&vCenter=true&width=550&lines=OS+Kernels+%26+macOS+Core+Operations;C%2B%2B%2C+Swift+%26+System+Programming;Hackintoshing+%26+Hardware+Troubleshooting;Linux+Administration+(LPIC-1)+%26+Networking" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=238636&center=true&vCenter=true&width=550&lines=C%2B%2B%2C+Swift+%26+System+Programming;Hackintoshing+%26+Hardware+Troubleshooting;Linux+Administration+(LPIC-1)+%26+Networking" alt="Typing SVG" />
     </a>
   </p>
 
   <!-- Badges -->
   <p align="center">
-    <img src="https://img.shields.io/badge/Education-Computer%20Eng.%20%40%20AUT-00599C?style=for-the-badge&logo=education&logoColor=white" />
-    <img src="https://img.shields.io/badge/Focus-macOS%20%26%20Linux%20Core-3DDC84?style=for-the-badge&logo=apple&logoColor=white" />
-    <img src="https://img.shields.io/badge/Location-Tehran%2C%20Iran-238636?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Education-Computer%20Eng.%20%40%20UUT-00599C?style=for-the-badge&logo=education&logoColor=white" />
+    <img src="https://img.shields.io/badge/Focus-Linux%20Core-3DDC84?style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/Location-Urmia%2C%20Iran-238636?style=for-the-badge" />
   </p>
 
 </div>
@@ -27,7 +27,7 @@
 * 🖥️ **Current Roles:** 
   * **DevOps** @ Freelancer
   * **Freelance Programmer**
-* 🗣️ **Languages:** Persian , English, Azeri
+* 🗣️ **Languages:** Persian , English, Azeri, Turkish
 
 ---
 
